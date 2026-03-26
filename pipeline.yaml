@@ -1,0 +1,21 @@
+pipeline:
+  name: terraform-oidc-test
+  organization: qxf2
+  team: testers-corner
+
+  providers:
+    github:
+      repository: testlaceapp/test-lambda
+      permissions: [read, clone]
+
+  tasks:
+    - name: terraform-run
+      image: hashicorp/terraform:1.5.0
+      script: |
+        echo "Checking identity..."
+        aws sts get-caller-identity
+
+        echo "Running Terraform..."
+        cd .lace
+        terraform init
+        terraform apply -auto-approve

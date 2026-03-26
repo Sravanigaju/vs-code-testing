@@ -1,0 +1,3 @@
+.lace/.terraform/
+.lace/terraform.tfstate
+.lace/terraform.tfstate.backup

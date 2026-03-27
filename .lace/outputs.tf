@@ -1,12 +1,12 @@
-output "bucket_arn" {
-  value = module.bucket.arn
+output "policy_attachment_attachment_id" {
+  value = module.policy_attachment.attachment_id
 }
-output "bucket_bucket_domain_name" {
-  value = module.bucket.bucket_domain_name
+output "policy_policy_arn" {
+  value = module.policy.policy_arn
 }
-output "bucket_bucket_regional_domain_name" {
-  value = module.bucket.bucket_regional_domain_name
+output "role_role_arn" {
+  value = module.role.role_arn
 }
-output "bucket_id" {
-  value = module.bucket.id
+output "role_role_name" {
+  value = module.role.role_name
 }

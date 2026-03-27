@@ -5,7 +5,7 @@ pipeline:
 
   providers:
     github:
-      repository: testlaceapp/test-lambda
+      repository: Sravanigaju/vs-code-testing
       permissions: [read, clone]
 
   tasks:

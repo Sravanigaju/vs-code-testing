@@ -11,5 +11,5 @@ module "policy_attachment" {
 module "role" {
   source             = "git::https://github.com/lace-cloud/registry-tf.git//modules/aws/iam/role?ref=254a248d30bd941f8c2f2b1c54707f50a9a67493"
   assume_role_policy = "{   \"Version\": \"2012-10-17\",   \"Statement\": [     {       \"Effect\": \"Allow\",       \"Principal\": {         \"Service\": \"ec2.amazonaws.com\"       },       \"Action\": \"sts:AssumeRole\"     }   ] }"
-  name               = "test-role-2"
+  name               = "test-role-3"
 }
